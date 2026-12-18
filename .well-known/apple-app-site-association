@@ -1,0 +1,27 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "CHF2B23FTZ.com.l7techs.souq974",
+        "appIDs": [
+          "CHF2B23FTZ.com.l7techs.souq974"
+        ],
+        "paths": [
+          "/listing/*",
+          "/s/*"
+        ],
+        "components": [
+          {
+            "/": "/listing/*",
+            "comment": "Shared listings"
+          },
+          {
+            "/": "/s/*",
+            "comment": "Store pages"
+          }
+        ]
+      }
+    ]
+  }
+}

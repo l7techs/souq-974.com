@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://souq-974.com/sitemap.xml

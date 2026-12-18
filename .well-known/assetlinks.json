@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.l7techs.souq974",
+      "sha256_cert_fingerprints": [
+        "REPLACE_WITH_PLAY_APP_SIGNING_KEY_SHA256",
+        "04:39:72:22:61:72:00:38:CB:AE:E2:25:23:6E:5C:4D:FC:09:1E:49:4A:CE:0D:44:13:26:06:DE:41:74:AE:05"
+      ]
+    }
+  }
+]
