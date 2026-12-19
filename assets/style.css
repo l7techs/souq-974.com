@@ -19,8 +19,7 @@
 }
 
 :root {
-  --maroon-300: #b5486b;
-  --maroon-600: #8a1538;
+  --maroon-600: #5e0e26;
   --maroon-900: #3d0718;
   --deep: #3a0616;
   --pearl: #f6efe4;
@@ -55,7 +54,7 @@
     --text: #f1e9ea;
     --muted: #bba9ad;
     --border: #3a282e;
-    --primary: #f2a7bc;
+    --primary: #e6d0ab;
     --on-primary: #3d0718;
     --accent: var(--sand-400);
     --danger: #f2b8b5;
